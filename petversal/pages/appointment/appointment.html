@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./appointment.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="logo"></div>
+        <div class="pages">
+            <a href="../landing/index.html">HOME</a>
+            <a href="../services/services.html">SERVICES</a>
+            <a href="../donation/donation.html">DONATIONS</a>
+            <a href="../about/about.html">ABOUT</a>
+            <a href="../contact/contact.html">CONTACT</a>
+        </div>
+        <div class="buttons-box">
+            <a href="../signup/signup.html">
+                <button class="btn signup">SIGNUP</button>
+            </a>
+            <a href="../login/login.html"><button class="btn login">LOGIN</button></a>
+        </div>
+    </div>
+
+    <div class="appointment-page-outter">
+        <div class="appointment-page">
+            <div class="appointment-image"></div>
+            <div class="appointment-form-section">
+                <div class="appointment-form-logo"></div>
+                <div class="appointment-form-heading">BOOK YOUR APPOINTMENT</div>
+                <form class="appointment-form">
+                    <div class="appointment-form-label">Customer Name</div>
+                    <input type="text" class="appointment-input" placeholder="Customer Name" name="customer_name">
+                    <div class="appointment-form-label">Pet Name</div>
+                    <input type="text" class="appointment-input" placeholder="Pet Name" name="pet_name">
+                    <div class="appointment-form-label">Contact Number</div>
+                    <input type="tel" class="appointment-input" placeholder="Contact Number" name="contact_number">
+                    <div class="appointment-form-label">Email</div>
+                    <input type="email" class="appointment-input" placeholder="Email" name="email">
+                    <div class="appointment-form-label">Pet Type</div>
+                    <select class="appointment-input-dropdown" name="pet_type">
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="bird">Bird</option>
+                    </select>
+                    <div class="appointment-form-label">Gender</div>
+                    <select class="appointment-input-dropdown" name="gender">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                    <div class="appointment-form-double-input">
+                        <div class="appointment-form-label">Date</div>
+                        <input type="date" class="appointment-input" name="date">
+                        <div class="appointment-form-label">Time</div>
+                        <input type="time" class="appointment-input" name="time">
+                    </div>
+                    <div class="appointment-form-label">Reason for Appointment</div>
+                    <input type="text" class="appointment-input" placeholder="Reason" name="reason">
+                    <div class="appointment-form-label">Additional Notes</div>
+                    <textarea class="appointment-input" placeholder="Additional Notes" name="notes"></textarea>
+                    <input type="submit" class="appointment-btn" value="Book Now">
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-logo"></div>
+            <div class="footer-pages">
+                <a href="../services/services.html">SERVICES</a>
+                <a href="../donation/donation.html">DONATIONS</a>
+                <a href="../terms_n_conditions/terms_n_condtions.html">TERMS AND CONDITIONS</a>
+                <a href="../privacy_policy/privacy_policy.html">PRIVACY POLICY</a>
+                <a href="../faq/faq.html">FAQ</a>
+            </div>
+            <div class="footer-social-media-box">
+                <div class="footer-social-media-icon instagram"></div>
+                <div class="footer-social-media-icon twitter"></div>
+                <div class="footer-social-media-icon facebook"></div>
+                <div class="footer-social-media-icon linkedin"></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                Copyrights &copy; 2024 | All rights reserved
+            </div>
+            <div class="footer-developed">
+                Developed by MET_WE_01
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

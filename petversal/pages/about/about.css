@@ -1,0 +1,305 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    padding: 0px;
+    margin: 0px;
+    cursor: pointer;
+}
+
+/* navbar */
+.navbar {
+    height: 54px;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 3px 3px 0px #1112;
+}
+
+.logo {
+    width: 120px;
+    height: 54px;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.pages {
+    width: 700px;
+    height: 54px;
+    margin-left: auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: flex-end;
+    font-weight: 700;
+}
+
+.pages>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+}
+
+.pages>a:hover {
+    color: #914B11;
+}
+
+.buttons-box {
+    margin: auto 0px auto 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    height: 35px;
+    width: 80px;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn.signup {
+    background-color: transparent;
+    border: 2px solid #914B11;
+    color: #914B11;
+}
+
+.btn.login {
+    background-color: #66350C;
+    color: #fff;
+    border: none;
+}
+
+/* about us page */
+.about-title-ribbon {
+    height: 112px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 112px;
+    background-color: #65150c91;
+    padding: 30px 40px;
+}
+
+.about-section-1 {
+    padding: 60px 60px 90px 60px;
+    display: flex;
+    gap: 30px;
+}
+
+.about-section-1-context {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    max-width: 550px;
+}
+
+.about-section-1-heading {
+    font-weight: 700;
+    font-size: 48px;
+    color: #65150C;
+}
+
+.about-section-1-description {
+    font-size: 18px;
+    line-height: 36px;
+}
+
+.about-section-1-image {
+    width: 100%;
+    background-image: url(../../assets/about-1.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 6px;
+}
+
+.about-customer-feedback {
+    display: flex;
+    gap: 30px;
+    padding: 90px 60px 80px 60px ;
+    background-color: #65150c33;
+}
+
+.about-customer-feedback-context {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    max-width: 570px;
+}
+
+.about-customer-feedback-heading {
+    font-weight: 700;
+    font-size: 48px;
+    color: #65150C;
+}
+
+.about-customer-feedback-description {
+    font-size: 18px;
+    line-height: 36px;
+}
+
+.about-customer-feedback-image {
+    width: 100%;
+    background-image: url(../../assets/about-2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 6px;
+}
+
+.about-customer-testimonial-slider {
+    padding: 60px 0px;
+}
+
+.footer {
+    padding: 30px 30px;
+    /* background-color: #66350C; */
+    background-color: #65150c3d;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    width: 200px;
+    height: 60px;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.footer-pages {
+    font-weight: 600;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    font-size: 16px;
+}
+
+.footer-pages>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+}
+
+.footer-social-media-box {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.footer-social-media-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    /* background-color: #FFFFFF40; */
+    background-color: #65150C;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: inset 0px 1px 0px 0px #111;
+    padding-top: 10px;
+
+}
+
+.footer-developed {
+    /* color: #FFFFFF40; */
+    color: #1119;
+}
+
+
+::-webkit-scrollbar {
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 25px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #65150C;
+    border-radius: 25px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #65150C;
+  }
+  .container {
+    display: flex;
+    gap: 12px;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 30px;
+    scroll-snap-type: x mandatory;
+    overflow-x: scroll;
+    scroll-padding: 30px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    margin: 0px auto;
+  }
+  .container .card {
+    display: flex;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    border-radius: 12px;
+    background: #fff;
+    scroll-snap-align: start;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+  }
+  .card .image {
+    height: 150px;
+    width: 150px;
+    padding: 4px;
+    background: #65150C;
+    border-radius: 50%;
+  }
+  .image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #fff;
+  }
+  .card h2 {
+    margin-top: 25px;
+    color: #333;
+    font-size: 22px;
+    font-weight: 600;
+  }
+  .card p {
+    margin-top: 4px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #333;
+    text-align: center;
+  }
+
+  .footer-social-media-icon.instagram {
+    background-image: url(../../assets/insta.png);
+    }
+    
+    .footer-social-media-icon.twitter {
+        background-image: url(../../assets/twitter.png);
+    }
+    
+    .footer-social-media-icon.facebook {
+    background-image: url(../../assets/fb.png);
+    }
+    
+    .footer-social-media-icon.linkedin {
+        background-image: url(../../assets/whatsapp.png);
+    }

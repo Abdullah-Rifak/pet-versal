@@ -1,0 +1,164 @@
+<!-- <?php
+require './config/conn.php';
+
+$errors = []; // Array to store validation errors
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    // Retrieve form data
+    $username = $_POST['username'];
+    $email = $_POST['email'];
+    $owner_name = $_POST['owner_name'];
+    $contact_number = $_POST['contact_number'];
+    $pet_name = $_POST['pet_name'];
+    $gender = $_POST['gender'];
+    $breed = $_POST['breed'];
+    $date_of_birth = $_POST['date_of_birth'];
+    $password = $_POST['password'];
+    $confirm_password = $_POST['confirm_password'];
+
+    // Validate username
+    if (empty($username)) {
+        $errors['username'] = "Username is required";
+    } else {
+        // Check if the username already exists
+        $check_username_query = "SELECT * FROM users WHERE username=?";
+        $stmt = $conn->prepare($check_username_query);
+        $stmt->bind_param("s", $username);
+        $stmt->execute();
+        $result = $stmt->get_result();
+        if ($result->num_rows > 0) {
+            $errors['username'] = "Username already exists";
+        }
+        $stmt->close();
+    }
+
+    // Validate other fields...
+
+    // Validate password match
+    if ($password !== $confirm_password) {
+        $errors['password'] = "Passwords do not match";
+    }
+
+    // If there are no validation errors, insert data into the database
+    if (empty($errors)) {
+        // Insert data into the database using prepared statements
+        $stmt = $conn->prepare("INSERT INTO registered_users (username, email, owner_name, contact_number, pet_name, gender, breed, date_of_birth, password) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)");
+        $stmt->bind_param("sssssssss", $username, $email, $owner_name, $contact_number, $pet_name, $gender, $breed, $date_of_birth, $password);
+
+        if ($stmt->execute()) {
+            echo "New record created successfully";
+        } else {
+            echo "Error: " . $stmt->error;
+        }
+
+        $stmt->close();
+    }
+}
+
+$conn->close();
+?> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./signup.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="logo"></div>
+        <div class="pages">
+            <a href="../landing/index.html">HOME</a>
+            <a href="../services/services.html">SERVICES</a>
+            <a href="../donation/donation.html">DONATIONS</a>
+            <a href="../about/about.html">ABOUT</a>
+            <a href="../contact/contact.html">CONTACT</a>
+        </div>
+        <div class="buttons-box">
+            <a href="../signup/signup.html">
+                <button class="btn signup">SIGNUP</button>
+            </a>
+            <a href="../login/login.html"><button class="btn login">LOGIN</button></a>
+        </div>
+    </div>
+
+    <div class="signup-page-outter">
+        <div class="signup-page">
+            <div class="signup-image"></div>
+            <div class="signup-form-section">
+                <div class="signup-form-logo"></div>
+                <div class="signup-form-heading">CREATE AN ACCOUNT</div>
+                <form class="signup-form" method="post" action="signup.php">
+                    <div class="signup-form-label">Username</div>
+                    <input type="text" class="signup-input" placeholder="Username" name="username" required>
+                    <div class="signup-form-label">Email</div>
+                    <input type="text" class="signup-input" placeholder="Email" name="email" required>
+                    <div class="signup-form-label">Owner name</div>
+                    <input type="text" class="signup-input" placeholder="Owner name" name="owner_name">
+                    <div class="signup-form-label">Contact number</div>
+                    <input type="tel" class="signup-input" placeholder="Contact number" name="contact_number">
+                    <div class="signup-form-label">Pet name</div>
+                    <input type="text" class="signup-input" placeholder="Pet name" name="pet_name">
+                    <div class="signup-form-double-input">
+                        <div class="signup-form-label">Gender</div>
+                        <input type="text" class="signup-input" placeholder="Gender" name="gender">
+                        <div class="signup-form-label">Breed</div>
+                        <input type="text" class="signup-input" placeholder="Breed" name="breed">
+                    </div>
+                    <div class="signup-form-label">Date of birth</div>
+                    <input type="date" class="signup-input" placeholder="DOB" name="date_of_birth">
+                    <div class="signup-form-label">Password</div>
+                    <input type="password" class="signup-input" placeholder="Password" name="password">
+                    <div class="signup-form-label">Confirm password</div>
+                    <input type="password" class="signup-input" placeholder="Confirm password" name="confirm_password">
+                    <div class="signup-tnc">
+                        <input type="checkbox" name="tnc">
+                        <div class="tnc-text">
+                            I agree to <a href="../terms_n_conditions/terms_n_condtions.html">Terms and
+                                Conditions</a> and <a href="../privacy_policy/privacy_policy.html">Privacy policy</a>
+                        </div>
+                    </div>
+                    <input type="submit" class="signup-btn" value="Create account">
+                    <div class="have-acount-text">
+                        Already have an account?<a href="../login/login.html">Login</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-logo"></div>
+            <div class="footer-pages">
+                <a href="../services/services.html">SERVICES</a>
+                <a href="../donation/donation.html">DONATIONS</a>
+                <a href="../terms_n_conditions/terms_n_condtions.html">TERMS AND CONDITIONS</a>
+                <a href="../privacy_policy/privacy_policy.html">PRIVACY POLICY</a>
+                <a href="../faq/faq.html">FAQ</a>
+            </div>
+            <div class="footer-social-media-box">
+                <div class="footer-social-media-icon instagram"></div>
+                <div class="footer-social-media-icon twitter"></div>
+                <div class="footer-social-media-icon facebook"></div>
+                <div class="footer-social-media-icon linkedin"></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                Copyrights &copy; 2024 | All rights reserved
+            </div>
+            <div class="footer-developed">
+                Developed by MET_WE_01
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

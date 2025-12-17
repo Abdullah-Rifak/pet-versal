@@ -1,0 +1,255 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    padding: 0px;
+    margin: 0px;
+    cursor: pointer;
+}
+input {
+    padding: 0px;
+    margin: 0px;
+}
+
+/* navbar */
+.navbar {
+    height: 54px;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 3px 3px 0px #1112;
+}
+
+.logo {
+    width: 120px;
+    height: 54px;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.pages {
+    width: 700px;
+    height: 54px;
+    margin-left: auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: flex-end;
+    font-weight: 700;
+}
+
+.pages>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+}
+
+.pages>a:hover {
+    color: #914B11;
+}
+
+.buttons-box {
+    margin: auto 0px auto 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    height: 35px;
+    width: 80px;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn.signup {
+    background-color: transparent;
+    border: 2px solid #914B11;
+    color: #914B11;
+}
+
+.btn.login {
+    background-color: #66350C;
+    color: #fff;
+    border: none;
+}
+
+.contact-title-ribbon {
+    height: 112px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 112px;
+    background-color: #65150c91;
+    padding: 30px 40px;
+}
+
+.contact-us-page {
+    padding: 120px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.details-heading {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 40px;
+}
+
+.details-description {
+    font-size: 18px;
+}
+
+.contact-location {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.location-map {
+    width: 400px;
+    height: 300px;
+    border-radius: 8px;
+    background-color: #1112;
+}
+
+.contact-newsletter {
+    border: 2px solid;
+    padding: 15px;
+}
+
+.contact-newsletter-context {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.newsletter-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    background-color: #66350C;
+}
+
+.newsletter-form {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.newsletter-form-row{
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+}
+
+.newsletter-form-label {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 32px;
+}
+
+.newsletter-form-input {
+    height: 24px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    outline: none;
+}
+
+.newsletter-submit-btn {
+    padding: 12px 12px;
+    height: 46px;
+    border-radius: 8px;
+}
+
+.footer {
+    padding: 30px 30px;
+    /* background-color: #66350C; */
+    background-color: #65150c3d;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    width: 200px;
+    height: 60px;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.footer-pages {
+    font-weight: 600;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    font-size: 16px;
+}
+
+.footer-pages>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+}
+
+.footer-social-media-box {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.footer-social-media-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    /* background-color: #FFFFFF40; */
+    background-color: #65150C;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: inset 0px 1px 0px 0px #111;
+    padding-top: 10px;
+
+}
+
+.footer-developed {
+    /* color: #FFFFFF40; */
+    color: #1119;
+}
+
+.footer-social-media-icon.instagram {
+    background-image: url(../../assets/insta.png);
+    }
+    
+    .footer-social-media-icon.twitter {
+        background-image: url(../../assets/twitter.png);
+    }
+    
+    .footer-social-media-icon.facebook {
+    background-image: url(../../assets/fb.png);
+    }
+    
+    .footer-social-media-icon.linkedin {
+        background-image: url(../../assets/whatsapp.png);
+    }

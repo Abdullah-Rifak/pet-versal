@@ -1,0 +1,258 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    padding: 0px;
+    margin: 0px;
+    cursor: pointer;
+}
+
+.navbar {
+    height: 54px;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 3px 3px 0px #1112;
+    /* position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000; 
+    background-color: #fff;  */
+}
+
+.logo {
+    width: 120px;
+    height: 54px;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.pages {
+    width: 700px;
+    height: 54px;
+    margin-left: auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: flex-end;
+    font-weight: 700;
+}
+
+.pages>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+}
+
+.pages>a:hover {
+    color: #914B11;
+}
+
+.buttons-box {
+    margin: auto 0px auto 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    height: 35px;
+    width: 80px;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn.signup {
+    background-color: transparent;
+    border: 2px solid #914B11;
+    color: #914B11;
+}
+
+.btn.login {
+    background-color: #66350C;
+    color: #fff;
+    border: none;
+}
+
+.signup-page-outter {
+    background-color: #65150c0d;
+}
+
+.signup-page {
+    display: flex;
+    padding: 20px 0px;
+    max-width: 1000px;
+    margin: 0px auto;
+    height: calc(100vh - 40px - 103px);
+}
+
+.signup-image {
+    width: 50%;
+    background-image: url(../../assets/2022-petindustry-blog-1100x576.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px 0px 0px 8px;
+}
+
+.signup-form-section {
+    width: calc(50% - 160px);
+    padding: 0px 80px 20px 80px;
+    overflow-y: auto;
+    background-color: #fff;
+    border-radius: 0px 8px 8px 0px;
+}
+
+.signup-form-logo {
+    width: 70px;
+    height: 50px;
+    margin-left: auto;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding: 30px;
+}
+
+.signup-form-heading {
+    font-weight: 700;
+    font-size: 20px;
+    color: #65150C;
+}
+
+.signup-form {
+    margin: 20px 0px 0px 0px;
+}
+
+.signup-form-label {
+    font-weight: 700;
+    font-size: 16px;
+    margin-top: 6px;
+}
+
+.signup-input {
+    margin-top: 6px;
+    outline: none;
+    border: 1px solid #D0CDCD;
+    width: calc(100% - 24px);
+    height: 24px;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.signup-tnc {
+    display: flex;
+    gap: 3px;
+    margin: 12px 0px;
+}
+
+.tnc-text {
+    font-size: 14px;
+}
+
+.tnc-text>a {
+    color: #65150C;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 8px 12px;
+    height: 42px;
+    background-color: #65150C;
+    color: #fff;
+    border-radius: 8px;
+    border: none;
+}
+
+.have-acount-text {
+    margin: 12px 0px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.have-acount-text>a {
+    color: #65150C;
+}
+
+.footer {
+    padding: 30px 30px;
+    background-color: #65150c3d;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    width: 200px;
+    height: 60px;
+    background-image: url(../../assets/Petversal-logo.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.footer-pages {
+    font-weight: 600;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    font-size: 16px;
+}
+
+.footer-pages>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+}
+
+.footer-social-media-box {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.footer-social-media-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    background-color: #65150C;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: inset 0px 1px 0px 0px #111;
+    padding-top: 10px;
+
+}
+
+.footer-developed {
+    color: #1119;
+}
+.footer-social-media-icon.instagram {
+    background-image: url(../../assets/insta.png);
+    }
+    
+    .footer-social-media-icon.twitter {
+        background-image: url(../../assets/twitter.png);
+    }
+    
+    .footer-social-media-icon.facebook {
+    background-image: url(../../assets/fb.png);
+    }
+    
+    .footer-social-media-icon.linkedin {
+        background-image: url(../../assets/whatsapp.png);
+    }
